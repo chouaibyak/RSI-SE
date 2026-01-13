@@ -1,0 +1,11 @@
+Commande 5 traitée par Thread Préparation. Stock restant : 5
+Commande 5 traitée par Thread Livraison. Stock restant : 5
+Commande 5 traitée par Thread Livraison. Stock restant : 10
+Commande 5 traitée par Thread Préparation. Stock restant : 5
+Commande 1 traitée par Thread Préparation. Stock restant : 4
+Commande 1 traitée par Thread Livraison. Stock restant : 4
+Commande 2 traitée par Thread Préparation. Stock restant : 2
+Commande 2 traitée par Thread Livraison. Stock restant : 2
+Commande 4 traitée par Thread Livraison. Stock restant : 2
+Commande 0 traitée par Thread Préparation. Stock restant : 2
+Commande 0 traitée par Thread Livraison. Stock restant : 2
